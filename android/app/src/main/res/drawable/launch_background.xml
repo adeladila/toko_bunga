@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://android.com">
+    <!-- Berikan warna background yang sama dengan widget Anda (Putih) -->
+    <item android:drawable="@android:color/white" />
+    
+    <!--
+    <item>
+        <bitmap
+            android:gravity="center"
+            android:src="@mipmap/launch_image" />
+    </item> 
+    -->
+</layer-list>
